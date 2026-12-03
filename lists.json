@@ -1,6 +1,6 @@
 {
   "schema_version": "2.3",
-  "updated": "2026-12-03 21:19",
+  "updated": "2026-12-04 00:08",
   "restaurants": [
     {
       "area": "Asok／Phrom Phong",
@@ -82,6 +82,15 @@
       "hours": "每日 24 小時營業（Google Maps 資訊，與貼文一致）",
       "url": "",
       "note": "已核實勝利紀念碑周邊分店（สาขาสามเหลี่ยมดินแดง，24 小時營業）"
+    },
+    {
+      "area": "羅勇／Laem Charoen Beach",
+      "name": "Laem Charoen Seafood Rayong",
+      "priority": "想去 ⭐",
+      "description": "品牌創始店；魚露炸鱸魚、三味蝦、蒸蟹；適合多人海鮮聚餐",
+      "hours": "第三方資訊每日 10:00–21:30",
+      "url": "",
+      "note": "截圖4.3（5,155）；已排兩日海鮮午餐，先不改正式行程"
     },
     {
       "area": "Siam／Siam Paragon",
