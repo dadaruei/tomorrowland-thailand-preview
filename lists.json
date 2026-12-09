@@ -1,6 +1,6 @@
 {
   "schema_version": "2.3",
-  "updated": "2026-12-09 06:07",
+  "updated": "2026-12-09 07:08",
   "restaurants": [
     {
       "area": "Asok／Phrom Phong",
@@ -78,10 +78,10 @@
       "area": "曼谷其他區域",
       "name": "โรตีสายไหม บังเอิญอร่อย（Bang Earn Aroi）",
       "priority": "想去 ⭐",
-      "description": "現做泰式糖絲捲餅 Roti Sai Mai（大城府名產糖絲搭配現烙薄餅皮）",
+      "description": "現做斑蘭糖絲捲餅 Roti Sai Mai；小份、大份、1公斤組合，可 Grab／LINE MAN 外送",
       "hours": "每日 24 小時營業（Google Maps 資訊，與貼文一致）",
       "url": "",
-      "note": "已核實勝利紀念碑周邊分店（สาขาสามเหลี่ยมดินแดง，24 小時營業）"
+      "note": "已核實勝利紀念碑周邊 Din Daeng 分店24小時；Grab 可依住宿地址查配送與費用；本次收藏合併，未重複新增"
     },
     {
       "area": "羅勇／Laem Charoen Beach",
